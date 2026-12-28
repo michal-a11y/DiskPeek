@@ -40,7 +40,7 @@ DiskPeek releases include a SHA-256 checksum for integrity verification.
 
 Download both the executable and checksum file into the same directory, then run:
 
-`Verify-DiskPeek.ps1`
+`CheckDiskPeek.ps1`
 
 The script compares the executable's SHA-256 hash against the published checksum.
 
