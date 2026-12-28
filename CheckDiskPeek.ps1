@@ -17,7 +17,7 @@ try {
     }
 
     if (!(Test-Path $checksumFile)) {
-        throw "DiskPeek.exe.sha256 not found."
+        throw "DiskPeek.sha256 not found."
     }
 
     $expected = (Get-Content $checksumFile -Raw).Trim().Split()[0]
