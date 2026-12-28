@@ -75,3 +75,10 @@ MIT License. See [LICENSE](LICENSE) for details.
 ---
 
 **DiskPeek** — Know your drives.
+
+#LICENSE
+### Icon attribution
+
+Application icon based on artwork by WPZOOM.
+Licensed under Creative Commons Attribution-ShareAlike 3.0.
+https://www.wpzoom.com/
