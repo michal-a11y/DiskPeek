@@ -31,7 +31,7 @@ DiskPeek provides a quick overview of your connected storage devices, displaying
 
 1. Download `DiskPeek.exe` from the [GitHub Releases](../../releases) page.
 2. Download the accompanying SHA-256 checksum file.
-3. Optionally verify the executable using `Verify-DiskPeek.ps1`.
+3. Optionally verify the executable using `CheckDiskPeek.ps1`.
 4. Run `DiskPeek.exe`.
 
 ## SHA-256 Verification
