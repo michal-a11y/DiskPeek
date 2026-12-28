@@ -76,7 +76,6 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 **DiskPeek** — Know your drives.
 
-#LICENSE
 ### Icon attribution
 
 Application icon based on artwork by WPZOOM.
